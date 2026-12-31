@@ -44,7 +44,9 @@ return [
     |
     */
 
-    'providers' => [],
+    'providers' => [
+        \App\Providers\XmlFeedSecurityServiceProvider::class,
+    ],
 
     /*
     |--------------------------------------------------------------------------
