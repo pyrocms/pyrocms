@@ -22,7 +22,16 @@ return [
     |
     */
 
-    'bindings' => [],
+    'bindings' => [
+        \Anomaly\UsersModule\Http\Controller\Admin\UsersController::class => \App\Security\Users\Controller\SecureUsersController::class,
+        \Anomaly\UsersModule\Http\Controller\Admin\RolesController::class => \App\Security\Users\Controller\SecureRolesController::class,
+        \Anomaly\UsersModule\User\Permission\PermissionFormBuilder::class => \App\Security\Users\UserPermission\PermissionFormBuilder::class,
+        \Anomaly\UsersModule\User\Permission\PermissionFormFields::class  => \App\Security\Users\UserPermission\PermissionFormFields::class,
+        \Anomaly\UsersModule\User\Permission\PermissionFormHandler::class => \App\Security\Users\UserPermission\PermissionFormHandler::class,
+        \Anomaly\UsersModule\Role\Permission\PermissionFormBuilder::class => \App\Security\Users\RolePermission\PermissionFormBuilder::class,
+        \Anomaly\UsersModule\Role\Permission\PermissionFormFields::class  => \App\Security\Users\RolePermission\PermissionFormFields::class,
+        \Anomaly\UsersModule\Role\Permission\PermissionFormHandler::class => \App\Security\Users\RolePermission\PermissionFormHandler::class,
+    ],
 
     /*
     |--------------------------------------------------------------------------
