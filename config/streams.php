@@ -22,7 +22,9 @@ return [
     |
     */
 
-    'bindings' => [],
+    'bindings' => [
+        \Anomaly\Streams\Platform\Http\Controller\FormController::class => \App\Security\Http\Controller\SecureFormController::class,
+    ],
 
     /*
     |--------------------------------------------------------------------------
