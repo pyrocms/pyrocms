@@ -11,7 +11,11 @@ return [
     |
     */
 
-    'listeners' => [],
+    'listeners' => [
+        \Anomaly\Streams\Platform\Entry\Event\GatherParserData::class => [
+            \App\Security\Entry\Listener\SanitizeEntryParserData::class,
+        ],
+    ],
 
     /*
     |--------------------------------------------------------------------------
