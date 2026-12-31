@@ -22,7 +22,10 @@ return [
     |
     */
 
-    'bindings' => [],
+    'bindings' => [
+        \Anomaly\Streams\Platform\StreamsPlugin::class                     => \App\Security\Twig\SecureStreamsPlugin::class,
+        \Anomaly\MarkdownFieldType\MarkdownFieldTypePresenter::class       => \App\Security\Markdown\SecureMarkdownFieldTypePresenter::class,
+    ],
 
     /*
     |--------------------------------------------------------------------------
@@ -33,7 +36,12 @@ return [
     |
     */
 
-    'singletons' => [],
+    'singletons' => [
+        \Anomaly\Streams\Platform\Asset\AssetPaths::class => \App\Security\Asset\SecureAssetPaths::class,
+        \Anomaly\Streams\Platform\Asset\Asset::class      => \App\Security\Asset\SecureAsset::class,
+        \Anomaly\Streams\Platform\Image\ImagePaths::class => \App\Security\Image\SecureImagePaths::class,
+        \Anomaly\Streams\Platform\Image\Image::class      => \App\Security\Image\SecureImage::class,
+    ],
 
     /*
     |--------------------------------------------------------------------------
